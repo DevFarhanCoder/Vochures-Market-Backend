@@ -1,0 +1,12 @@
+{
+  "name": "nearbuy-backend",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm --prefix apps/api run build",
+    "dev": "npm --prefix apps/api run dev",
+    "start": "npm --prefix apps/api run start"
+  }
+}
